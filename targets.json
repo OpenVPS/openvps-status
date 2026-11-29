@@ -1,0 +1,8 @@
+{
+  "targets": [
+    { "name": "OpenVPS website", "type": "http", "url": "https://openvps.dev" },
+    { "name": "OpenVPS docs", "type": "http", "url": "https://docs.openvps.dev" },
+    { "name": "OpenVPS API (reachable; 401 without a key is expected)", "type": "http", "url": "https://api.openvps.dev/v1/me", "expected_status": [200, 401, 403] },
+    { "name": "My server SSH (edit host)", "type": "tcp", "host": "example.com", "port": 22 }
+  ]
+}
